@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>OrdersWidget</class>
+ <widget class="QWidget" name="OrdersWidget">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>1000</width><height>600</height></rect>
+  </property>
+  <layout class="QVBoxLayout" name="layoutOrders">
+   <item>
+    <layout class="QHBoxLayout" name="layoutOrderButtons">
+     <item>
+      <widget class="QLabel" name="labelTable">
+       <property name="text">
+        <string>Стол:</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QSpinBox" name="spinTable">
+       <property name="minimum">
+        <number>1</number>
+       </property>
+       <property name="maximum">
+        <number>50</number>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnOrderNew">
+       <property name="text">
+        <string>Новый заказ</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnOrderPay">
+       <property name="text">
+        <string>Оплатить</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnOrderCancel">
+       <property name="text">
+        <string>Отменить заказ</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="spacerOrders">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+      </spacer>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QTableView" name="tableOrders"/>
+   </item>
+   <item>
+    <widget class="QLabel" name="labelItems">
+     <property name="text">
+      <string>Состав выбранного заказа:</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="layoutItemForm">
+     <item>
+      <widget class="QComboBox" name="comboDish">
+       <property name="minimumSize">
+        <size>
+         <width>200</width>
+         <height>0</height>
+        </size>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QSpinBox" name="spinQty">
+       <property name="minimum">
+        <number>1</number>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnItemAdd">
+       <property name="text">
+        <string>Добавить в заказ</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnItemDelete">
+       <property name="text">
+        <string>Убрать из заказа</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="spacerItems">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QLabel" name="labelOrderTotal">
+       <property name="text">
+        <string>Итого: 0 руб.</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QTableView" name="tableItems">
+     <property name="maximumSize">
+      <size>
+       <width>16777215</width>
+       <height>200</height>
+      </size>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
